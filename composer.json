@@ -1,0 +1,17 @@
+{
+    "name": "karim/cv",
+    "autoload": {
+        "psr-4": {
+            "Karim\\Cv\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "karim",
+            "email": "karimboufares29@gmail.com"
+        }
+    ],
+    "require": {
+        "mpdf/mpdf": "^8.2"
+    }
+}
